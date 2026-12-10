@@ -1,0 +1,7 @@
+# g8d5-98d84e
+*.exe
+target/
+*.lock.bak
+dist/
+node_modules/
+# wx24-985c
