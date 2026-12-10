@@ -1,0 +1,15 @@
+{
+  "build": "g8d5-98d84e",
+  "stack": [
+    "typescript",
+    "go",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 814,
+  "rev": "rsfx-850a"
+}
